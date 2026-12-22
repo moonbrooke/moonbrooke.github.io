@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MOONBROOKE</title>
+    <link rel="icon" href="https://fav.farm/🌙" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
@@ -112,16 +113,16 @@
             <a href="https://github.com/moonbrooke" class="item" target="_blank">GitHub</a>
         </div>
 
-        <fieldset id="projects-container">
-            <legend>Projects</legend>
-        </fieldset>
+        <!-- <fieldset id="projects-container"> -->
+        <!--     <legend>Projects</legend> -->
+        <!-- </fieldset> -->
 
         <footer>
             <p>Malo periculosam libertatem quam quietum servitium.</p>
         </footer>
     </div>
 
-    <script src="data.js"></script>
+    <!-- <script src="data.js"></script> -->
 
     <script>
         const b = document.getElementById('t');
@@ -140,19 +141,19 @@
             }
         };
 
-        const projectsContainer = document.getElementById('projects-container');
-        let projectsHTML = '<legend>Projects</legend>\n';
-
-        if (typeof projectsData !== 'undefined') {
-            Object.values(projectsData).forEach(project => {
-                const icon = project.icon ? `${project.icon} ` : '';
-
-                projectsHTML += `${icon}<a href="${project.url}" class="item">${project.title}</a> (${project.description})<br>\n`;
-            });
-            projectsContainer.innerHTML = projectsHTML;
-        } else {
-            projectsContainer.innerHTML += 'Failed to load projects.';
-        }
+        // const projectsContainer = document.getElementById('projects-container');
+        // let projectsHTML = '<legend>Projects</legend>\n';
+        //
+        // if (typeof projectsData !== 'undefined') {
+        //     Object.values(projectsData).forEach(project => {
+        //         const icon = project.icon ? `${project.icon} ` : '';
+        //
+        //         projectsHTML += `${icon}<a href="${project.url}" class="item">${project.title}</a> (${project.description})<br>\n`;
+        //     });
+        //     projectsContainer.innerHTML = projectsHTML;
+        // } else {
+        //     projectsContainer.innerHTML += 'Failed to load projects.';
+        // }
     </script>
 </body>
 
